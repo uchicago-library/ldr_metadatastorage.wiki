@@ -1,4 +1,4 @@
-/
+## /
 
 communication protocol: Web
 
@@ -8,7 +8,7 @@ error conditions(s): None
 
 This endpoint is GUARANTEED to return a list of contexts available from the root of the API.
 
-/collections
+## /collections
 
 communication protocols: Web
 
@@ -29,7 +29,7 @@ responseType: aggregate
 response: contains items element and inside items an item element that contains a URI resolvable to a particular 
 collection
 
-/collections/[collection identifier/sub-collection identifier/sub-sub-collection identifier]
+## /collections/[collection identifier/sub-collection identifier/sub-sub-collection identifier]
 
 communication protocols: Web
 
@@ -50,7 +50,7 @@ responseType: aggregate
 response: contains items element and inside items an item element that contains a URI resolvable to a particular 
 collection
 
-/collection/[collection identifier]
+## /collection/[collection identifier]
 
 communication protocol: Web
 
@@ -90,7 +90,7 @@ The PUT method for this endpoint is is GUARANTEED to modify the record for the c
 - this proxy metadata may be in any format: binary, text, json, xml, et cetera.
 - See contract for POST submissions to the ldr metadata storage section for more information
 
-/collection/[collection identifier]/core
+## /collection/[collection identifier]/core
 
 communication protocol: Web
 
@@ -110,7 +110,7 @@ responseType: atomic
 
 response: contains metadata element and inside metadata element is the core metadata for this particular collection
 
-/collection/[collection identifier]/proxies
+## /collection/[collection identifier]/proxies
 
 communication protocol: Web
 
@@ -131,7 +131,7 @@ responseType: aggregate
 response: contains items element and inside items an item element that contains a URI resolvable to a particular proxy 
 endpoint available for this particular collection
 
-/collection/[collection identifier]/proxies/[proxy identifier]
+## /collection/[collection identifier]/proxies/[proxy identifier]
 
 communication protocol: Web
 
