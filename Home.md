@@ -30,11 +30,11 @@ COROLLARY: the metadata storage should be able to store technical metadata about
 
 ## Table of Contents
 
-1. [List of Endpoints](AvailableEndpoints.md)
-1. [Specifications for Each Endpoint](DescriptionOfEndpoints.md)
-1. [Description of the Different Kinds of Responses to Expect](DifferentResponses.md)
-1. [Exectations for Core Metadata](WhatIsCoreMetadata.md)
-1. [Expecations for Proxy Metadata](WhatisProxyMetadata.md)
-1. [How to Add Data to the System](ContractForPostingData.md)
-1. [Glossary of Terms](Glossary.md)
+1. [List of Endpoints](/wiki/AvailableEndpoints)
+1. [Specifications for Each Endpoint](/wiki/DescriptionOfEndpoints)
+1. [Description of the Different Kinds of Responses to Expect](/wiki/DifferentResponses)
+1. [Exectations for Core Metadata](/wiki/WhatIsCoreMetadata)
+1. [Expecations for Proxy Metadata](/wiki/WhatisProxyMetadata)
+1. [How to Add Data to the System](/wiki/ContractForPostingData)
+1. [Glossary of Terms](/wiki/Glossary)
 
