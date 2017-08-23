@@ -20,3 +20,19 @@ When it finds the collection, the system will search for the identified proxy in
 ```
 
 The consuming client will have the responsibility to interpret the base64 string, store the contents of the decoded string, and create functionality to interact with the proxy metadata returned. The ldr metadata storage responsibility's ends as soon the proxy metadata is returned.
+
+Proxy metadata is stored as a collection containing two elements
+
+- dc:identifier
+- dc:type with value "proxy"
+- dc:description
+
+It looks like the following
+
+```xml
+<collection>
+    <dc:identifier>[a proxy metadata identifier]</dc:identifier>
+    <dc:description>[a base64 string]</dc:description>
+    <dc:type>proxy</dc:type>
+</collection>
+```
