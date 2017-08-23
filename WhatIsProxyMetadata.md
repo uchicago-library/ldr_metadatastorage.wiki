@@ -27,12 +27,12 @@ Proxy metadata is stored as a collection containing two elements
 - dc:type with value "proxy"
 - dc:description
 
-It looks like the following
+It looks like the following sample record, which has an identifier of "biz-bob-mods" that uniquely identifies it in the context of the metadatastorage system. It has a dc:type field with value proxy. Finally, it has a dc:description field that has a value of a string of alphanumeric characters terminating in two equal signs which is a base64 string of some byte stream.
 
 ```xml
 <collection>
-    <dc:identifier>[a proxy metadata identifier]</dc:identifier>
-    <dc:description>[a base64 string]</dc:description>
+    <dc:identifier>biz-bob-mods</dc:identifier>
+    <dc:description>Aakl23985423905;==</dc:description>
     <dc:type>proxy</dc:type>
 </collection>
 ```
